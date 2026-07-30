@@ -1,0 +1,329 @@
+<title>Politique de confidentialité — Halo</title>
+<style>
+  :root {
+    --bg: #f6f8f4;
+    --surface: #ffffff;
+    --surface-2: #eef2ea;
+    --text: #16241c;
+    --text-dim: #56655c;
+    --accent: #2f6b4f;
+    --accent-soft: #e3ede6;
+    --line: rgba(22, 36, 28, 0.13);
+    --serif: ui-serif, Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1512;
+      --surface: #161f1a;
+      --surface-2: #1c2621;
+      --text: #e8efe9;
+      --text-dim: #94a89c;
+      --accent: #74c298;
+      --accent-soft: #1d2e24;
+      --line: rgba(255, 255, 255, 0.12);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1512;
+    --surface: #161f1a;
+    --surface-2: #1c2621;
+    --text: #e8efe9;
+    --text-dim: #94a89c;
+    --accent: #74c298;
+    --accent-soft: #1d2e24;
+    --line: rgba(255, 255, 255, 0.12);
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f8f4;
+    --surface: #ffffff;
+    --surface-2: #eef2ea;
+    --text: #16241c;
+    --text-dim: #56655c;
+    --accent: #2f6b4f;
+    --accent-soft: #e3ede6;
+    --line: rgba(22, 36, 28, 0.13);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  header.top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  .mark {
+    width: 34px; height: 34px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--accent);
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .brand {
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(28px, 5vw, 38px);
+    font-weight: 600;
+    line-height: 1.15;
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+  .updated {
+    color: var(--text-dim);
+    font-size: 13.5px;
+    margin: 0 0 36px;
+  }
+
+  .tldr {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 40px;
+  }
+  .tldr h2 {
+    font-family: var(--serif);
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin: 0 0 12px;
+  }
+  .tldr ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .tldr li { margin-bottom: 8px; }
+  .tldr li:last-child { margin-bottom: 0; }
+
+  nav.toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-bottom: 48px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+  }
+  nav.toc a {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 13.5px;
+  }
+  nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); }
+
+  section { margin-bottom: 40px; scroll-margin-top: 20px; }
+  section h2 {
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 600;
+    margin: 0 0 14px;
+    text-wrap: balance;
+  }
+  section p { margin: 0 0 14px; color: var(--text); }
+  section p:last-child { margin-bottom: 0; }
+  section ul { padding-left: 20px; margin: 0 0 14px; }
+  section li { margin-bottom: 6px; }
+
+  .compare {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 18px;
+    font-size: 14.5px;
+  }
+  .compare-wrap { overflow-x: auto; }
+  .compare th, .compare td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .compare th {
+    font-family: var(--serif);
+    font-weight: 600;
+    color: var(--text-dim);
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .compare td:first-child { color: var(--text-dim); white-space: nowrap; }
+
+  .pill {
+    display: inline-block;
+    font-size: 12px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  a.inline { color: var(--accent); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    color: var(--text-dim);
+    font-size: 13.5px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    section, .tldr { animation: fade 0.4s ease-out both; }
+  }
+  @keyframes fade {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+
+<div class="page">
+  <header class="top">
+    <div class="mark">☾</div>
+    <div class="brand">Halo</div>
+  </header>
+
+  <h1>Politique de confidentialité</h1>
+  <p class="updated">Dernière mise à jour : 31 juillet 2026</p>
+
+  <div class="tldr">
+    <h2>En bref</h2>
+    <ul>
+      <li>Halo fonctionne entièrement <strong>sans compte</strong> : tes réglages et ta progression restent alors uniquement sur ton téléphone.</li>
+      <li>Si tu crées un compte (optionnel), on stocke ton email et l'historique de tes séances pour les retrouver sur un autre appareil.</li>
+      <li>Aucune donnée n'est vendue ni partagée avec des tiers. Pas de publicité, pas de tracking.</li>
+      <li>Tu peux supprimer ton compte et toutes tes données en un geste, à tout moment, depuis l'app.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#responsable">Qui gère l'app</a>
+    <a href="#donnees">Données collectées</a>
+    <a href="#partage">Partage avec des tiers</a>
+    <a href="#securite">Sécurité</a>
+    <a href="#droits">Tes droits</a>
+    <a href="#conservation">Conservation</a>
+    <a href="#enfants">Enfants</a>
+    <a href="#modifications">Modifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="responsable">
+    <h2>Qui gère cette application</h2>
+    <p>Halo est développée et gérée par un développeur indépendant, Ediz Yalçın. Cette politique s'applique à l'application mobile « Halo », disponible sur l'App Store, et couvre l'ensemble des données traitées par l'app, qu'elles restent sur ton appareil ou soient envoyées à nos serveurs si tu crées un compte.</p>
+  </section>
+
+  <section id="donnees">
+    <h2>Données collectées</h2>
+    <p>La quantité de données traitées dépend d'un seul choix de ta part : crées-tu un compte ou non.</p>
+
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>Donnée</th>
+            <th>Sans compte <span class="pill">par défaut</span></th>
+            <th>Avec un compte <span class="pill">optionnel</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Réglages (langue, couleur, mode, rappel)</td>
+            <td>Stockés uniquement sur ton téléphone</td>
+            <td>Stockés uniquement sur ton téléphone</td>
+          </tr>
+          <tr>
+            <td>Historique des séances de dhikr</td>
+            <td>Stocké uniquement sur ton téléphone, jamais transmis</td>
+            <td>Également envoyé à nos serveurs, associé à ton compte</td>
+          </tr>
+          <tr>
+            <td>Adresse email</td>
+            <td>Non collectée</td>
+            <td>Collectée, pour t'identifier et te reconnecter</td>
+          </tr>
+          <tr>
+            <td>Mot de passe</td>
+            <td>Non collecté</td>
+            <td>Géré et chiffré par notre prestataire d'authentification, jamais visible en clair par nous</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Les données de compte (email et historique) sont hébergées par Supabase, sur des serveurs situés en Irlande (Union européenne). Elles nous permettent de faire fonctionner le service, de corriger les problèmes techniques et de comprendre l'usage général de l'application pour l'améliorer.</p>
+  </section>
+
+  <section id="partage">
+    <h2>Ce que nous ne faisons pas</h2>
+    <ul>
+      <li>Pas de publicité ni d'identifiants publicitaires (IDFA)</li>
+      <li>Pas de revente ou de partage de données avec des tiers</li>
+      <li>Pas de suivi entre applications ou sites web</li>
+      <li>Pas d'analyse comportementale à des fins commerciales</li>
+    </ul>
+  </section>
+
+  <section id="securite">
+    <h2>Sécurité</h2>
+    <p>Les mots de passe sont gérés par Supabase selon des standards d'authentification reconnus ; nous n'y avons jamais accès en clair. L'accès aux données de séances est protégé par des règles strictes : chaque utilisateur ne peut consulter que ses propres données, jamais celles des autres.</p>
+  </section>
+
+  <section id="droits">
+    <h2>Tes droits</h2>
+    <p>À tout moment, tu peux :</p>
+    <ul>
+      <li>Consulter ta progression directement dans l'app (écran Progression)</li>
+      <li>Supprimer ton compte et l'ensemble des données associées, instantanément, depuis <em>Réglages → Compte → Supprimer mon compte</em></li>
+      <li>Nous écrire pour toute question sur tes données : <a class="inline" href="mailto:ediz@live.be">ediz@live.be</a></li>
+    </ul>
+  </section>
+
+  <section id="conservation">
+    <h2>Conservation des données</h2>
+    <p>Les données stockées uniquement sur ton téléphone y restent tant que tu ne désinstalles pas l'application. Les données liées à un compte sont conservées tant que le compte existe, et supprimées définitivement et immédiatement lorsque tu supprimes ton compte.</p>
+  </section>
+
+  <section id="enfants">
+    <h2>Enfants</h2>
+    <p>Halo ne cible pas spécifiquement les enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.</p>
+  </section>
+
+  <section id="modifications">
+    <h2>Modifications de cette politique</h2>
+    <p>Cette politique peut évoluer si l'application change. La date en haut de cette page indique la dernière mise à jour.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Pour toute question relative à cette politique ou à tes données personnelles : <a class="inline" href="mailto:ediz@live.be">ediz@live.be</a></p>
+  </section>
+
+  <footer>
+    Halo — application de dhikr guidé. Cette page est la politique de confidentialité officielle de l'application, référencée dans sa fiche App Store.
+  </footer>
+</div>
