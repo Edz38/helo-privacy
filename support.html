@@ -1,0 +1,196 @@
+<title>Halo — Assistance</title>
+<style>
+  :root {
+    --bg: #f6f8f4;
+    --surface: #ffffff;
+    --surface-2: #eef2ea;
+    --text: #16241c;
+    --text-dim: #56655c;
+    --accent: #2f6b4f;
+    --accent-soft: #e3ede6;
+    --line: rgba(22, 36, 28, 0.13);
+    --serif: ui-serif, Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1512;
+      --surface: #161f1a;
+      --surface-2: #1c2621;
+      --text: #e8efe9;
+      --text-dim: #94a89c;
+      --accent: #74c298;
+      --accent-soft: #1d2e24;
+      --line: rgba(255, 255, 255, 0.12);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1512;
+    --surface: #161f1a;
+    --surface-2: #1c2621;
+    --text: #e8efe9;
+    --text-dim: #94a89c;
+    --accent: #74c298;
+    --accent-soft: #1d2e24;
+    --line: rgba(255, 255, 255, 0.12);
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f8f4;
+    --surface: #ffffff;
+    --surface-2: #eef2ea;
+    --text: #16241c;
+    --text-dim: #56655c;
+    --accent: #2f6b4f;
+    --accent-soft: #e3ede6;
+    --line: rgba(22, 36, 28, 0.13);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  header.top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  .mark {
+    width: 34px; height: 34px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--accent);
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .brand {
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(28px, 5vw, 38px);
+    font-weight: 600;
+    line-height: 1.15;
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+  .lead {
+    color: var(--text-dim);
+    font-size: 15px;
+    margin: 0 0 36px;
+    max-width: 56ch;
+  }
+
+  .contact {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .contact-text h2 {
+    font-family: var(--serif);
+    font-size: 15px;
+    margin: 0 0 4px;
+  }
+  .contact-text p {
+    margin: 0;
+    color: var(--text-dim);
+    font-size: 13.5px;
+  }
+  .contact a.button {
+    background: var(--accent);
+    color: var(--bg);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+  :root[data-theme="dark"] .contact a.button,
+  @media (prefers-color-scheme: dark) { .contact a.button { color: #0e1512; } }
+
+  section { margin-bottom: 36px; }
+  section h2 {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  section p { margin: 0; color: var(--text); }
+
+  a.inline { color: var(--accent); }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--text-dim);
+    font-size: 13px;
+  }
+</style>
+
+<div class="page">
+  <header class="top">
+    <div class="mark">☾</div>
+    <div class="brand">Halo</div>
+  </header>
+
+  <h1>Assistance</h1>
+  <p class="lead">Une question, un bug, une suggestion sur l'application Halo ? Cette page répond aux questions les plus courantes et te dit comment nous contacter directement.</p>
+
+  <div class="contact">
+    <div class="contact-text">
+      <h2>Besoin d'aide ?</h2>
+      <p>Réponse sous quelques jours.</p>
+    </div>
+    <a class="button" href="mailto:ediz@live.be?subject=Assistance%20Halo">Nous écrire</a>
+  </div>
+
+  <section>
+    <h2>Comment activer le rappel aux heures de prière ?</h2>
+    <p>Dans l'app, ouvre les réglages (icône 🎨) puis active « Rappel aux heures de prière ». L'app te demandera l'autorisation d'accéder à ta position (pour calculer les horaires) et d'envoyer des notifications. Ta position n'est jamais envoyée ni stockée, elle sert uniquement au calcul local des horaires.</p>
+  </section>
+
+  <section>
+    <h2>Pourquoi créer un compte ?</h2>
+    <p>Un compte est entièrement optionnel. Il permet de garder ta progression (séries de dhikr, historique) si tu changes de téléphone. Sans compte, l'app fonctionne normalement et tes données restent uniquement sur ton appareil.</p>
+  </section>
+
+  <section>
+    <h2>Comment supprimer mon compte et mes données ?</h2>
+    <p>Va dans Réglages → Compte → « Supprimer mon compte ». La suppression est immédiate et définitive : toutes les données associées à ton compte sont effacées de nos serveurs.</p>
+  </section>
+
+  <section>
+    <h2>L'app ne fonctionne pas comme prévu</h2>
+    <p>Écris-nous en décrivant ce qui se passe (l'écran concerné, ce que tu attendais, ce qui s'est passé à la place) — ça nous aide à corriger rapidement.</p>
+  </section>
+
+  <footer>
+    Halo — application de dhikr guidé. Voir aussi notre <a class="inline" href="index.html">politique de confidentialité</a>.
+  </footer>
+</div>
